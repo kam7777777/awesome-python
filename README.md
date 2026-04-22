@@ -617,7 +617,8 @@ _Tools of static analysis, linters and code quality checkers. Also see [awesome-
 ## Testing
 
 _Libraries for testing codebases and generating test data._
-
+* [pytest](https://github.com/pytest-dev/pytest) - A mature full-featured Python testing tool.
+* * [faker](https://github.com/joke2k/faker) - Library for generating fake data for testing.
 - Frameworks
   - [hypothesis](https://github.com/HypothesisWorks/hypothesis) - Hypothesis is an advanced Quickcheck style property based testing library.
   - [pytest](https://github.com/pytest-dev/pytest) - A mature full-featured Python testing tool.
